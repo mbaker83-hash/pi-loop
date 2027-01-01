@@ -112,24 +112,14 @@ gitignored.
 Pi is not a daemon: loops do not fire while Pi is closed. Overdue loops are rolled forward to the
 next future slot on restore — there is no catch-up burst.
 
-## Install (release pending — not yet published)
-
-> **Unreleased:** `@mbaker83/pi-loop` has not been published to npm and no release tag exists yet.
-> The npm/git install commands below are the intended paths once a release is cut; they have not
-> been verified.
-
-Try from a checkout now:
-
-```bash
-pi -e ./extensions/loop/index.ts
-```
-
-Once published (pending):
+## Install
 
 ```bash
 pi install npm:@mbaker83/pi-loop
-pi install git:github.com/mbaker83-hash/pi-loop@v0.1.0   # tag pending
+pi install git:github.com/mbaker83-hash/pi-loop@v0.1.0
 ```
+
+Or try without installing: `pi -e npm:@mbaker83/pi-loop` / `pi -e ./extensions/loop/index.ts`.
 
 ## Development
 
@@ -138,9 +128,8 @@ npm install
 npm run check    # typecheck + npm test + biome
 ```
 
-Contributions: fork, branch, PR. **Planned before publication (pending):** `main` branch
-protection with a required `check` CI status and CODEOWNERS review, and no direct pushes. These
-rules are not yet configured on the current repository.
+Contributions: fork, branch, PR. `main` is protected — PRs require CI green (`check`) and a
+review (CODEOWNERS). No direct pushes.
 
 ## License
 
